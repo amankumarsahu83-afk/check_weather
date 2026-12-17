@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #97b4d7, #e0cb91);
+}
+
+.container {
+    width: 400px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(225, 237, 198, 0.563);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.search-box button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #ecedee;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #b2bcc8;
+}
+
+.weather-box {
+    text-align: center;
+    color: #18304b;
+}
+
+.location h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.location p {
+    color: #40566d;
+    font-size: 14px;
+}
+
+.weather-icon img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin: 15px 0;
+}
+
+.temperature h1 {
+    font-size: 55px;
+    margin-bottom: 8px;
+}
+
+.temperature p {
+    font-size: 19px;
+    text-transform: capitalize;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.detail {
+    text-align: center;
+}
+
+.detail h3 {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.detail p {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    font-size: 11px;
+    color: #40566d;
+    margin-top: 25px;
+}
+.weather-box{
+    display: none;
+}
+.error{
+    text-align: left;
+    margin: 5px;
+    font-size: 15px;
+    color: red;
+    display:none;
+}
